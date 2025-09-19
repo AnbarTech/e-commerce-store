@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoe Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Shoe<span>Store</span></div>
+    <ul>
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="cart.html">Cart 🛒</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Step Into Style</h1>
+    <p>Latest collection of shoes</p>
+  </header>
+
+  <!-- Search & Filter -->
+  <section class="filter-section">
+    <input type="text" id="searchBar" placeholder="Search products...">
+    <div class="filter-buttons">
+      <button onclick="filterCategory('all')">All</button>
+      <button onclick="filterCategory('Air Forge')">Air Forge</button>
+      <button onclick="filterCategory('Jordan')">Jordan</button>
+      <button onclick="filterCategory('Blazer')">Blazer</button>
+      <button onclick="filterCategory('Crater')">Crater</button>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-container" id="product-list">
+      <div class="product-card" data-category="Air Forge">
+        <img src="https://media.voguebusiness.com/photos/60140c4680e198421a9ec8d1/master/pass/sneakers-sustainability-voguebus-janine-abrenilla-jan-21-promo.jpg" alt="Shoe">
+        <h3>Air Forge</h3>
+        <p>$119</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+        <button onclick="addToCart('Air Forge',119)">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="Jordan">
+        <img src="https://assets.promptbase.com/DALLE_IMAGES%2F6D0owTZVn5sIK1Qezl9I%2Fresized%2F1682018122290_1000x1000.webp?alt=media&token=d9555c19-8463-480a-b060-ae090cb03778" alt="Shoe">
+        <h3>Jordan Classic</h3>
+        <p>$150</p>
+        <p class="stars">⭐⭐⭐⭐</p>
+        <button onclick="addToCart('Jordan Classic',150)">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="Blazer">
+        <img src="https://andscape.com/wp-content/uploads/2022/12/as_year-best-sneakers.png" alt="Shoe">
+        <h3>Blazer Pro</h3>
+        <p>$99</p>
+        <p class="stars">⭐⭐⭐</p>
+        <button onclick="addToCart('Blazer Pro',99)">Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="Crater">
+        <img src="https://www.hollywoodreporter.com/wp-content/uploads/2025/02/best-womens-retro-sneakers-spring-MAIN-2025.jpg?w=1296&h=730&crop=1" alt="Shoe">
+        <h3>Crater Max</h3>
+        <p>$130</p>
+        <p class="stars">⭐⭐⭐⭐⭐</p>
+        <button onclick="addToCart('Crater Max',130)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review-container">
+      <div class="review-card">
+        <p>⭐⭐⭐⭐⭐</p>
+        <p>“Best quality shoes I’ve ever bought!”</p>
+        <h4>- Ali</h4>
+      </div>
+      <div class="review-card">
+        <p>⭐⭐⭐⭐</p>
+        <p>“Comfortable and stylish.”</p>
+        <h4>- Sara</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notification -->
+  <div id="cart-notification">Item added to cart 🛒</div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShoeStore | All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
